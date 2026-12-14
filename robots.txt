@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gatemonetarychill.github.io/l4d2-addon-manager/sitemap.xml

@@ -1,0 +1,15 @@
+l4d2-addon
+l4d2-addon-windows
+l4d2-addon-offline
+l4d2-addon-tool
+l4d2-addon-save-editor
+l4d2-addon-config-editor
+l4d2-addon-profile-manager
+l4d2-addon-manager
+l4d2-addon-manager-windows
+l4d2-addon-create-collections
+l4d2-addon-detect-conflicts
+l4d2-addon-manage-addon-sets
+l4d2-addon-saved-profiles
+l4d2-addon-quick-restore
+l4d2-addon-comparison-view
